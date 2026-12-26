@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Campus Life | Bule Hora University</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <div class="brand">
+      <img src="logo.png" alt="Bule Hora University logo">
+      <h1>Bule Hora University</h1>
+    </div>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="academics.html">Academics</a></li>
+        <li><a href="campus-life.html" class="active">Campus Life</a></li>
+        <li><a href="transport.html">Transport</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- TOP: students on campus -->
+    <div class="hero">
+      <img src="images/students.jpg" alt="Students walking on the campus">
+      <h2>Campus Life</h2>
+      <p>Where students eat, read, play and meet friends.</p>
+    </div>
+
+    <!-- CAFE: photo + menu table -->
+    <section class="two-columns">
+      <div>
+        <img src="cafe.jpg" alt="Students eating in the university cafe">
+      </div>
+      <div>
+        <h3>Student Cafe</h3>
+        <p>
+          The student cafe is located in the heart of the campus, making it easily accessible to all students. Students particularly like the affordable prices and the variety of food options available.
+        </p>
+        <table>
+          <tr>
+            <th>Meal</th>
+            <th>Hours</th>
+          </tr>
+          <tr>
+            <td>Breakfast</td>
+            <td>12:30_2:00</td>
+          </tr>
+          <tr>
+            <td>Lunch</td>
+            <td>5:30_7:00</td>
+          </tr>
+          <tr>
+            <td>Dinner</td>
+            <td>10:30_12:30</td>
+          </tr>
+        </table>
+      </div>
+    </section>
+
+    <!-- LIBRARY + SPORTS -->
+    <section>
+      <h3>Library and Sports</h3>
+      <div class="two-columns">
+        <div>
+          <img src="images/library.jpg" alt="University library">
+          <p>The university library offers a quiet study environment with comfortable seating and modern facilities. It houses a vast collection of books and journals, and is open from 8:00 AM to 8:00 PM on weekdays.</p>
+        </div>
+        <div>
+          <img src="images/sports.jpg" alt="Sports field">
+          <p>The campus features well-maintained sports fields and facilities for various activities. Student clubs regularly use these spaces for training and competitions.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- FORM: club registration -->
+    <section>
+      <h3>Join a Student Club</h3>
+      <form action="#" method="post">
+        <label for="full-name">Full name</label>
+        <input type="text" id="full-name" name="full-name" required>
+
+        <label for="student-email">Email</label>
+        <input type="email" id="student-email" name="student-email" required>
+
+        <label for="club">Club</label>
+        <select id="club" name="club">
+          <option>Sports club</option>
+          <option>Computer club</option>
+          <option>Literature club</option>
+          <option>Add your own club</option>
+        </select>
+
+        <label for="reason">Why do you want to join?</label>
+        <textarea id="reason" name="reason" rows="3"></textarea>
+
+        <button type="submit">Join club</button>
+      </form>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="footer-columns">
+      <div>
+        <strong>Bule Hora University</strong><br>
+        Bule Hora, Oromia, Ethiopia<br>
+        Phone: +251 46 443 0199
+      </div>
+      <div>
+        <strong>Quick Links</strong>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="copyright">&copy; 2026 Bule Hora University. Student project.</p>
+  </footer>
+
+</body>
+</html>

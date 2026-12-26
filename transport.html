@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Transport | Bule Hora University</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <div class="brand">
+      <img src="images/logo.png" alt="Bule Hora University logo">
+      <h1>Bule Hora University</h1>
+    </div>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="academics.html">Academics</a></li>
+        <li><a href="campus-life.html">Campus Life</a></li>
+        <li><a href="transport.html" class="active">Transport</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- TOP: bus photo -->
+    <div class="hero">
+      <img src="bus.jpg" alt="University bus parked on the campus">
+      <h2>Transport</h2>
+      <p>University buses carry health students and staff every working day.</p>
+    </div>
+
+    <!-- TABLE 1: health students -->
+    <section>
+      <h3>Health Students Service (to the hospital)</h3>
+      <p>The hospital is far from the campus, so a bus takes health students there and brings them back.</p>
+      <table>
+        <tr>
+          <th>Trip</th>
+          <th>Route</th>
+          <th>Time (Ethiopian time)</th>
+        </tr>
+        <tr>
+          <td>Morning</td>
+          <td>University to hospital</td>
+          <td>2:00 or 2:30</td>
+        </tr>
+        <tr>
+          <td>Midday</td>
+          <td>University to hospital</td>
+          <td>6:30 to 7:30</td>
+        </tr>
+        <tr>
+          <td>Evening</td>
+          <td>Hospital to university</td>
+          <td>10:30</td>
+        </tr>
+      </table>
+    </section>
+
+    <!-- TABLE 2: staff -->
+    <section>
+      <h3>Staff Service</h3>
+      <table>
+        <tr>
+          <th>Trip</th>
+          <th>Purpose</th>
+          <th>Time (Ethiopian time)</th>
+        </tr>
+        <tr>
+          <td>Morning</td>
+          <td>Brings staff to work</td>
+          <td>2:00</td>
+        </tr>
+        <tr>
+          <td>Lunch leave</td>
+          <td>Takes staff to lunch</td>
+          <td>6:30</td>
+        </tr>
+        <tr>
+          <td>Lunch return</td>
+          <td>Brings staff back after lunch</td>
+          <td>7:30</td>
+        </tr>
+        <tr>
+          <td>End of work</td>
+          <td>Takes staff home</td>
+          <td>11:00</td>
+        </tr>
+      </table>
+    </section>
+
+    <!-- OTHER VEHICLES + students photo -->
+    <section>
+      <h3>Our Vehicles</h3>
+      <div class="two-columns">
+        <div>
+          <img src="mini bus.jpg" alt="University minibus and other vehicles">
+          <p>unversity mini buses are used for various transportation needs on campus.</p>
+        </div>
+        <div>
+          <img src="bus.jpg" alt="Students waiting for the bus">
+          <p>Students wait for the bus at the designated stops around campus.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- FORM: transport request -->
+    <section>
+      <h3>Request Transport</h3>
+      <form action="#" method="post">
+        <label for="requester">Full name</label>
+        <input type="text" id="requester" name="requester" required>
+
+        <label for="service">Service</label>
+        <select id="service" name="service">
+          <option>Health students service</option>
+          <option>Staff service</option>
+          <option>Other trip</option>
+        </select>
+
+        <label for="trip-date">Date</label>
+        <input type="date" id="trip-date" name="trip-date">
+
+        <label for="trip-details">Details</label>
+        <textarea id="trip-details" name="trip-details" rows="3"></textarea>
+
+        <button type="submit">Send request</button>
+      </form>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="footer-columns">
+      <div>
+        <strong>Bule Hora University</strong><br>
+        Bule Hora, Oromia, Ethiopia<br>
+        Phone: +251 46 443 0199
+      </div>
+      <div>
+        <strong>Quick Links</strong>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="copyright">&copy; 2026 Bule Hora University. group 2 Student project.</p>
+  </footer>
+
+</body>
+</html>
